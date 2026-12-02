@@ -83,8 +83,8 @@ class ProductsComparisonController extends ControllerBase {
   /**
    * {@inheritdoc}
    */
-  public static function create(ContainerInterface $container) {
-    return new static(
+  public static function create(ContainerInterface $container): self{
+    return new self(
       $container->get('request_stack'),
       $container->get('router.route_provider'),
       $container->get('products_comparison.product_search'),
