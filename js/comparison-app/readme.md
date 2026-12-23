@@ -2,7 +2,9 @@
 
 This example demonstrates how the `ol` package can be used with [Vite](https://vitejs.dev/).
 
-To get started, run the following (requires Node 14+):
+Vite 8 requires Node.js 20.19 or later on the 20.x line, or Node.js 22.12 or later.
+
+To get started, run the following:
 
     npx create-ol-app my-app --template vite
 

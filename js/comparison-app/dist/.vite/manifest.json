@@ -1,20 +1,20 @@
 {
-  "_preact-DcfIFuch.js": {
-    "file": "assets/preact-DcfIFuch.js",
+  "_preact-CclHSleZ.js": {
+    "file": "assets/preact-CclHSleZ.js",
     "name": "preact"
   },
-  "_proj4-DSgk6v-w.js": {
-    "file": "assets/proj4-DSgk6v-w.js",
+  "_proj4-CfYQ5nM1.js": {
+    "file": "assets/proj4-CfYQ5nM1.js",
     "name": "proj4"
   },
   "src/main.js": {
-    "file": "assets/productComparison-CxCZqgic.js",
+    "file": "assets/productComparison-Dz4oqLAg.js",
     "name": "productComparison",
     "src": "src/main.js",
     "isEntry": true,
     "imports": [
-      "_preact-DcfIFuch.js",
-      "_proj4-DSgk6v-w.js"
+      "_preact-CclHSleZ.js",
+      "_proj4-CfYQ5nM1.js"
     ],
     "css": [
       "assets/productComparison-BQ0poqFm.css"
