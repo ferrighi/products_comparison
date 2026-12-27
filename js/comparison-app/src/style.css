@@ -145,6 +145,29 @@
   cursor: pointer;
 }
 
+/* Anchor the date lists to their fields while keeping native touch pickers. */
+@supports (appearance: base-select) and selector(::picker(select)) {
+  @media (pointer: fine) {
+    .comparison-app-shell select:is(#productOne, #productTwo),
+    .comparison-app-shell select:is(#productOne, #productTwo)::picker(select) {
+      appearance: base-select;
+    }
+
+    .comparison-app-shell select:is(#productOne, #productTwo) {
+      display: flex;
+      line-height: 1.25;
+    }
+
+    .comparison-app-shell select:is(#productOne, #productTwo)::picker(select) {
+      max-block-size: min(20rem, 40vh);
+      overflow-y: auto;
+      border-color: var(--comparison-border);
+      border-radius: .375rem;
+      color: inherit;
+    }
+  }
+}
+
 .comparison-app-shell .comparison-controls .plot-button {
   align-self: flex-start;
   display: inline-flex;
